@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎧 Mi Blog Musical Futurista</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎶 Mi Blog Musical</h1>
+    <p>Explora canciones, noticias y ritmos del futuro</p>
+  </header>
+
+  <main>
+    <section id="player-section">
+      <h2>Reproductor Avanzado</h2>
+      <div class="player">
+        <img id="album-art" src="https://i.postimg.cc/Y2mthtRb/album-default.jpg" alt="Portada del álbum">
+        <h3 id="song-title">Selecciona una canción</h3>
+        <audio id="audio-player" controls></audio>
+        <div class="controls">
+          <button id="prev">⏮️</button>
+          <button id="play-pause">▶️</button>
+          <button id="next">⏭️</button>
+        </div>
+      </div>
+      <div class="playlist">
+        <h3>Lista de Canciones</h3>
+        <ul id="song-list"></ul>
+      </div>
+    </section>
+
+    <section id="blog-section">
+      <h2>Publicaciones Musicales</h2>
+      <div id="posts"></div>
+      <div class="add-post">
+        <h3>📝 Nueva Publicación</h3>
+        <input type="text" id="post-title" placeholder="Título de la publicación">
+        <textarea id="post-content" placeholder="Escribe algo sobre música..."></textarea>
+        <button id="add-post-btn">Publicar</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mi Blog Musical Futurista | Diseñado con ❤️ y ritmo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

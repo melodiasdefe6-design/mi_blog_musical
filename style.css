@@ -1,0 +1,112 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at center, #0a0a0a, #1a1a1a);
+  color: #e0e0e0;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(90deg, #ff00ff, #00ffff);
+  padding: 20px;
+  color: black;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px rgba(255,255,255,0.8);
+}
+
+.player {
+  margin: 30px auto;
+  width: 300px;
+  background: #111;
+  border: 2px solid #00ffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+.player img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  font-size: 30px;
+  color: #00ffff;
+  margin: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+  color: #ff00ff;
+}
+
+.playlist {
+  margin-top: 20px;
+}
+
+.playlist ul {
+  list-style: none;
+  padding: 0;
+}
+
+.playlist li {
+  background: #222;
+  margin: 5px auto;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 250px;
+}
+
+.playlist li:hover {
+  background: #333;
+  color: #00ffff;
+}
+
+.add-post {
+  margin: 40px auto;
+  width: 90%;
+  max-width: 600px;
+  background: #111;
+  border: 2px solid #ff00ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.add-post input, .add-post textarea {
+  width: 90%;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+#add-post-btn {
+  background: linear-gradient(90deg, #00ffff, #ff00ff);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#add-post-btn:hover {
+  opacity: 0.8;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  background: #111;
+  border-top: 2px solid #00ffff;
+  color: #999;
+}
